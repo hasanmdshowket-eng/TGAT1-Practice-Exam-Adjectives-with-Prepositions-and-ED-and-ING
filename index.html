@@ -1,0 +1,2078 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>TGAT1 English Communication – Practice Test 1 (CEFR B2)</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        :root {
+            --bg: #f3f5fa;
+            --card-bg: #ffffff;
+            --accent: #004a7c;
+            --accent-soft: #e3edf7;
+            --accent-strong: #003357;
+            --border: #d4d8e2;
+            --correct: #1b7a3f;
+            --incorrect: #b3261e;
+            --text-main: #222222;
+            --text-muted: #555555;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background: var(--bg);
+            font-family: "Times New Roman", Times, serif;
+            color: var(--text-main);
+        }
+
+        .page-wrapper {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 24px 16px 40px 16px;
+        }
+
+        .header {
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 20px 24px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.04);
+            border: 1px solid var(--border);
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        .header-title {
+            margin: 0;
+            font-size: 1.4rem;
+            color: var(--accent-strong);
+        }
+
+        .header-subtitle {
+            margin: 4px 0 0 0;
+            font-size: 0.95rem;
+            color: var(--text-muted);
+        }
+
+        .header-meta {
+            margin-top: 8px;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 2px 10px;
+            border-radius: 999px;
+            border: 1px solid var(--border);
+            background: var(--accent-soft);
+            color: var(--accent-strong);
+            font-size: 0.8rem;
+        }
+
+        .controls {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 8px;
+        }
+
+        button {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            border-radius: 999px;
+            padding: 7px 16px;
+            border: 1px solid var(--border);
+            background: #ffffff;
+            color: var(--accent-strong);
+            font-size: 0.85rem;
+            cursor: pointer;
+            transition: background 0.15s ease, transform 0.1s ease, box-shadow 0.15s ease;
+        }
+
+        button:hover {
+            background: var(--accent-soft);
+            transform: translateY(-1px);
+            box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+        }
+
+        button:active {
+            transform: translateY(0);
+            box-shadow: none;
+        }
+
+        button.primary {
+            background: var(--accent);
+            color: #ffffff;
+            border-color: var(--accent);
+        }
+
+        button.primary:hover {
+            background: var(--accent-strong);
+        }
+
+        .main {
+            margin-top: 16px;
+        }
+
+        .section-card {
+            background: var(--card-bg);
+            border-radius: 12px;
+            margin-bottom: 20px;
+            border: 1px solid var(--border);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.03);
+        }
+
+        .section-header {
+            padding: 14px 20px;
+            border-bottom: 1px solid var(--border);
+            background: #f8f9fc;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 8px;
+        }
+
+        .section-title {
+            margin: 0;
+            font-size: 1.05rem;
+            color: var(--accent-strong);
+        }
+
+        .section-subtitle {
+            margin: 0;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        .section-body {
+            padding: 18px 20px 14px 20px;
+        }
+
+        .instructions {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            margin-bottom: 12px;
+        }
+
+        .question {
+            padding: 10px 12px;
+            border-radius: 8px;
+            margin-bottom: 8px;
+            border: 1px solid transparent;
+        }
+
+        .question:nth-child(odd) {
+            background: #fafbfe;
+        }
+
+        .question-number {
+            font-weight: bold;
+            margin-bottom: 4px;
+        }
+
+        .question-text {
+            margin-bottom: 6px;
+        }
+
+        .options {
+            margin-left: 12px;
+        }
+
+        .option {
+            display: flex;
+            align-items: flex-start;
+            gap: 6px;
+            font-size: 0.95rem;
+            margin-bottom: 4px;
+        }
+
+        .option input[type="radio"] {
+            margin-top: 3px;
+        }
+
+        .question.correct {
+            border-color: var(--correct);
+            background: #e8f4ec;
+        }
+
+        .question.incorrect {
+            border-color: var(--incorrect);
+            background: #fbeaea;
+        }
+
+        .feedback {
+            font-size: 0.8rem;
+            margin-top: 4px;
+        }
+
+        .feedback.correct {
+            color: var(--correct);
+        }
+
+        .feedback.incorrect {
+            color: var(--incorrect);
+        }
+
+        .section-footer {
+            padding: 10px 20px 16px 20px;
+            border-top: 1px solid var(--border);
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 8px;
+            background: #fafbfe;
+        }
+
+        .score-display {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        .score-display strong {
+            color: var(--accent-strong);
+        }
+
+        .global-summary {
+            margin-top: 10px;
+            font-size: 0.95rem;
+            color: var(--accent-strong);
+        }
+
+        .global-summary span {
+            display: inline-block;
+            margin-right: 12px;
+        }
+
+        .legend {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            margin-top: 6px;
+        }
+
+        @media (max-width: 768px) {
+            .header-meta {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .section-header {
+                flex-direction: column;
+            }
+            .question {
+                padding: 8px 10px;
+            }
+            .section-body, .section-footer {
+                padding-left: 12px;
+                padding-right: 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="page-wrapper">
+    <header class="header">
+        <h1 class="header-title">TGAT1 English Communication – Practice Test 1</h1>
+        <p class="header-subtitle">Focus: Adjectives + Prepositions &amp; -ed / -ing Adjectives in Academic and Professional Communication (CEFR B2)</p>
+        <div class="header-meta">
+            <div>
+                <span class="badge">Total: 60 MCQs</span>
+                <span class="badge">Target Level: B2</span>
+                <span class="badge">Format: TGAT1-style Practice</span>
+            </div>
+            <div class="controls">
+                <button class="primary" onclick="gradeAll()">Grade All Sections</button>
+                <button onclick="resetExam()">Reset All Answers</button>
+            </div>
+        </div>
+        <div class="legend">
+            After grading: green = correct, red = incorrect. Section scores appear under each section.
+        </div>
+        <div id="globalSummary" class="global-summary"></div>
+    </header>
+
+    <main class="main" id="examForm">
+        <!-- PART 1 – SPEAKING SKILL -->
+        <section class="section-card" id="part1">
+            <div class="section-header">
+                <div>
+                    <h2 class="section-title">Part 1 – Speaking Skill (Questions 1–30)</h2>
+                    <p class="section-subtitle">Question–Response, Short Conversations, Long Conversations (Communication in context)</p>
+                </div>
+                <div>
+                    <button onclick="gradeSection('S1')">Grade Q1–10</button>
+                    <button onclick="gradeSection('S2')">Grade Q11–20</button>
+                    <button onclick="gradeSection('S3')">Grade Q21–30</button>
+                </div>
+            </div>
+            <div class="section-body">
+                <p class="instructions"><strong>Section 1 (Q1–10):</strong> Choose the most appropriate response.</p>
+
+                <!-- Q1–10: Section S1 -->
+                <div class="question" data-q="q1" data-section="S1">
+                    <div class="question-number">Q1.</div>
+                    <div class="question-text">
+                        You want to politely complain to your lecturer about unclear instructions for an assignment. What is the safest way to express your feeling?
+                    </div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q1" value="A">
+                            <span>A. Your instructions are really confusing.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q1" value="B">
+                            <span>B. I’m completely confused by the instructions.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q1" value="C">
+                            <span>C. The instructions are confused.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q1" value="D">
+                            <span>D. I’m very confusing about the instructions.</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q1"></div>
+                </div>
+
+                <div class="question" data-q="q2" data-section="S1">
+                    <div class="question-number">Q2.</div>
+                    <div class="question-text">
+                        You are writing an email to a professor about joining their research project. Which sentence sounds natural and professional?
+                    </div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q2" value="A">
+                            <span>A. I am very interested about working on your project next semester.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q2" value="B">
+                            <span>B. I am very interesting in working on your project next semester.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q2" value="C">
+                            <span>C. I am very interested in working on your project next semester.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q2" value="D">
+                            <span>D. I am very interested for working on your project next semester.</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q2"></div>
+                </div>
+
+                <div class="question" data-q="q3" data-section="S1">
+                    <div class="question-number">Q3.</div>
+                    <div class="question-text">
+                        Your friend asks how you feel about a long, difficult lecture you just attended.
+                    </div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q3" value="A">
+                            <span>A. I was really tiring after that lecture.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q3" value="B">
+                            <span>B. That lecture was very tired for me.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q3" value="C">
+                            <span>C. I felt really tired; the lecture was quite tiring.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q3" value="D">
+                            <span>D. I felt really tiring; the lecture was quite tired.</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q3"></div>
+                </div>
+
+                <div class="question" data-q="q4" data-section="S1">
+                    <div class="question-number">Q4.</div>
+                    <div class="question-text">
+                        You want to praise a classmate’s skill in handling Q&amp;A during a presentation.
+                    </div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q4" value="A">
+                            <span>A. You were really good in answering difficult questions.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q4" value="B">
+                            <span>B. You were really good at answering difficult questions.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q4" value="C">
+                            <span>C. You were really good for answering difficult questions.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q4" value="D">
+                            <span>D. You were really good to answering difficult questions.</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q4"></div>
+                </div>
+
+                <div class="question" data-q="q5" data-section="S1">
+                    <div class="question-number">Q5.</div>
+                    <div class="question-text">
+                        A colleague is worried about a tight deadline. You want to show empathy.
+                    </div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q5" value="A">
+                            <span>A. I completely understand – I’m a bit worried of the deadline too.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q5" value="B">
+                            <span>B. I completely understand – I’m a bit worried about the deadline too.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q5" value="C">
+                            <span>C. I completely understand – I’m a bit worried at the deadline too.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q5" value="D">
+                            <span>D. I completely understand – I’m a bit worried in the deadline too.</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q5"></div>
+                </div>
+
+                <div class="question" data-q="q6" data-section="S1">
+                    <div class="question-number">Q6.</div>
+                    <div class="question-text">
+                        You want to give feedback on a meeting that was not engaging, but you want to protect the relationship.
+                    </div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q6" value="A">
+                            <span>A. You were boring in that meeting.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q6" value="B">
+                            <span>B. That meeting was so bored.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q6" value="C">
+                            <span>C. I felt a little bored during the meeting.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q6" value="D">
+                            <span>D. I was very boring because of that meeting.</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q6"></div>
+                </div>
+
+                <div class="question" data-q="q7" data-section="S1">
+                    <div class="question-number">Q7.</div>
+                    <div class="question-text">
+                        You are talking about a new AI writing tool that supports student emails.
+                    </div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q7" value="A">
+                            <span>A. The tool is very useful; it’s good at students who are shy.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q7" value="B">
+                            <span>B. The tool is very useful; it’s good in students who are shy.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q7" value="C">
+                            <span>C. The tool is very useful; it’s good for students who are shy.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q7" value="D">
+                            <span>D. The tool is very useful; it’s good to students who are shy.</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q7"></div>
+                </div>
+
+                <div class="question" data-q="q8" data-section="S1">
+                    <div class="question-number">Q8.</div>
+                    <div class="question-text">
+                        You want to say that your supervisor behaved kindly towards a new intern.
+                    </div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q8" value="A">
+                            <span>A. She was very friendly with the new intern.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q8" value="B">
+                            <span>B. She was very friendly to the new intern.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q8" value="C">
+                            <span>C. She was very friendly for the new intern.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q8" value="D">
+                            <span>D. She was very friendly at the new intern.</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q8"></div>
+                </div>
+
+                <div class="question" data-q="q9" data-section="S1">
+                    <div class="question-number">Q9.</div>
+                    <div class="question-text">
+                        A friend asks why you admire your project team.
+                    </div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q9" value="A">
+                            <span>A. I’m really proud of how our team handled the crisis.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q9" value="B">
+                            <span>B. I’m really proud for how our team handled the crisis.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q9" value="C">
+                            <span>C. I’m really proud about how our team handled the crisis.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q9" value="D">
+                            <span>D. I’m really proud at how our team handled the crisis.</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q9"></div>
+                </div>
+
+                <div class="question" data-q="q10" data-section="S1">
+                    <div class="question-number">Q10.</div>
+                    <div class="question-text">
+                        You are evaluating your own communication in an online class.
+                    </div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q10" value="A">
+                            <span>A. I’m often confusing in discussions, but I’m improving.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q10" value="B">
+                            <span>B. I’m often confused in discussions, but I’m improving.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q10" value="C">
+                            <span>C. I often confuse in discussions, but I’m improving.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q10" value="D">
+                            <span>D. I’m often confused about the discussions, so they are confusing.</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q10"></div>
+                </div>
+
+                <hr style="margin:18px 0; border:none; border-top:1px solid var(--border);">
+
+                <!-- Section 2: Q11–20 -->
+                <p class="instructions"><strong>Section 2 (Q11–20):</strong> Short conversations. Choose the best option for each blank.</p>
+
+                <!-- Q11–14 -->
+                <p><em>Conversation 1</em></p>
+                <p style="margin-left:8px; font-size:0.95rem;">
+                    Lecturer: I’ve read your draft report. How do you feel about your results?<br>
+                    Student: Honestly, I’m a bit <strong>___ (11)</strong> the small sample size.<br>
+                    Lecturer: That’s a fair concern. But you should also be <strong>___ (12)</strong> the improvement in your survey design.<br>
+                    Student: Yes, I’m quite <strong>___ (13)</strong> the clarity of the new questions. They seem more <strong>___ (14)</strong> for our target group.
+                </p>
+
+                <div class="question" data-q="q11" data-section="S2">
+                    <div class="question-number">Q11.</div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q11" value="A">
+                            <span>A. worried about</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q11" value="B">
+                            <span>B. worried of</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q11" value="C">
+                            <span>C. worried at</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q11" value="D">
+                            <span>D. worried in</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q11"></div>
+                </div>
+
+                <div class="question" data-q="q12" data-section="S2">
+                    <div class="question-number">Q12.</div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q12" value="A">
+                            <span>A. proud of</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q12" value="B">
+                            <span>B. proud for</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q12" value="C">
+                            <span>C. proud about of</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q12" value="D">
+                            <span>D. proud at</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q12"></div>
+                </div>
+
+                <div class="question" data-q="q13" data-section="S2">
+                    <div class="question-number">Q13.</div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q13" value="A">
+                            <span>A. interest in</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q13" value="B">
+                            <span>B. interesting in</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q13" value="C">
+                            <span>C. interested in</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q13" value="D">
+                            <span>D. interested about</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q13"></div>
+                </div>
+
+                <div class="question" data-q="q14" data-section="S2">
+                    <div class="question-number">Q14.</div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q14" value="A">
+                            <span>A. confused</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q14" value="B">
+                            <span>B. confusing</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q14" value="C">
+                            <span>C. suitable</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q14" value="D">
+                            <span>D. suitable for</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q14"></div>
+                </div>
+
+                <p style="margin-top:10px;"><em>Conversation 2</em></p>
+                <p style="margin-left:8px; font-size:0.95rem;">
+                    Manager: How did the client react to the new proposal?<br>
+                    Analyst: At first, they were a little <strong>___ (15)</strong> the technical details, but they seemed genuinely <strong>___ (16)</strong> our long-term plan.<br>
+                    Manager: That’s encouraging. You were very <strong>___ (17)</strong> answering their questions.
+                </p>
+
+                <div class="question" data-q="q15" data-section="S2">
+                    <div class="question-number">Q15.</div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q15" value="A">
+                            <span>A. confused by</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q15" value="B">
+                            <span>B. confusing by</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q15" value="C">
+                            <span>C. confused about of</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q15" value="D">
+                            <span>D. confusing about</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q15"></div>
+                </div>
+
+                <div class="question" data-q="q16" data-section="S2">
+                    <div class="question-number">Q16.</div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q16" value="A">
+                            <span>A. interest in</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q16" value="B">
+                            <span>B. interested in</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q16" value="C">
+                            <span>C. interested about</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q16" value="D">
+                            <span>D. interesting in</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q16"></div>
+                </div>
+
+                <div class="question" data-q="q17" data-section="S2">
+                    <div class="question-number">Q17.</div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q17" value="A">
+                            <span>A. good in</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q17" value="B">
+                            <span>B. good for</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q17" value="C">
+                            <span>C. good at</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q17" value="D">
+                            <span>D. good to</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q17"></div>
+                </div>
+
+                <p style="margin-top:10px;"><em>Conversation 3</em></p>
+                <p style="margin-left:8px; font-size:0.95rem;">
+                    Student A: How was your internship interview?<br>
+                    Student B: Quite intense. The panel was very professional but not very <strong>___ (18)</strong> me at the beginning.<br>
+                    Student A: That sounds stressful. Were you <strong>___ (19)</strong> the questions they asked?<br>
+                    Student B: Yes, but I tried to sound <strong>___ (20)</strong> learning new skills, even under pressure.
+                </p>
+
+                <div class="question" data-q="q18" data-section="S2">
+                    <div class="question-number">Q18.</div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q18" value="A">
+                            <span>A. friendly to</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q18" value="B">
+                            <span>B. friendly with</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q18" value="C">
+                            <span>C. friendly at</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q18" value="D">
+                            <span>D. friendly for</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q18"></div>
+                </div>
+
+                <div class="question" data-q="q19" data-section="S2">
+                    <div class="question-number">Q19.</div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q19" value="A">
+                            <span>A. nervous of</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q19" value="B">
+                            <span>B. nervous about</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q19" value="C">
+                            <span>C. nervous in</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q19" value="D">
+                            <span>D. nervous at</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q19"></div>
+                </div>
+
+                <div class="question" data-q="q20" data-section="S2">
+                    <div class="question-number">Q20.</div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q20" value="A">
+                            <span>A. exciting about</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q20" value="B">
+                            <span>B. excited about</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q20" value="C">
+                            <span>C. excited of</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q20" value="D">
+                            <span>D. exciting of</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q20"></div>
+                </div>
+
+                <hr style="margin:18px 0; border:none; border-top:1px solid var(--border);">
+
+                <!-- Section 3: Q21–30 -->
+                <p class="instructions"><strong>Section 3 (Q21–30):</strong> Long conversations. Choose the best option for each blank.</p>
+
+                <p><em>Conversation 4</em></p>
+                <p style="margin-left:8px; font-size:0.95rem;">
+                    HR Officer: We’ve just finished analysing the staff survey. Have you seen the results?<br>
+                    Team Leader: Yes. The numbers are quite <strong>___ (21)</strong>; almost 60% of employees are thinking about leaving within a year.<br>
+                    HR Officer: That’s exactly why management is so <strong>___ (22)</strong> the new mentoring programme. They hope it will make people feel more supported.<br>
+                    Team Leader: I was really <strong>___ (23)</strong> by one comment: “My manager is polite, but the online meetings are exhausting and confusing.”<br>
+                    HR Officer: That’s interesting. It suggests people are not angry <strong>___ (24)</strong> their managers—just frustrated with the structure of the meetings.<br>
+                    Team Leader: Right. Maybe we should ask training to help us design more <strong>___ (25)</strong> meeting agendas.
+                </p>
+
+                <div class="question" data-q="q21" data-section="S3">
+                    <div class="question-number">Q21.</div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q21" value="A">
+                            <span>A. worrying</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q21" value="B">
+                            <span>B. worried</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q21" value="C">
+                            <span>C. confused</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q21" value="D">
+                            <span>D. tiring</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q21"></div>
+                </div>
+
+                <div class="question" data-q="q22" data-section="S3">
+                    <div class="question-number">Q22.</div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q22" value="A">
+                            <span>A. interested about</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q22" value="B">
+                            <span>B. interested in</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q22" value="C">
+                            <span>C. interesting in</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q22" value="D">
+                            <span>D. interest in</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q22"></div>
+                </div>
+
+                <div class="question" data-q="q23" data-section="S3">
+                    <div class="question-number">Q23.</div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q23" value="A">
+                            <span>A. surprised</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q23" value="B">
+                            <span>B. surprising</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q23" value="C">
+                            <span>C. surprised of</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q23" value="D">
+                            <span>D. surprising at</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q23"></div>
+                </div>
+
+                <div class="question" data-q="q24" data-section="S3">
+                    <div class="question-number">Q24.</div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q24" value="A">
+                            <span>A. of</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q24" value="B">
+                            <span>B. about</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q24" value="C">
+                            <span>C. in</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q24" value="D">
+                            <span>D. at</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q24"></div>
+                </div>
+
+                <div class="question" data-q="q25" data-section="S3">
+                    <div class="question-number">Q25.</div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q25" value="A">
+                            <span>A. clear and interesting</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q25" value="B">
+                            <span>B. clearly and interesting</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q25" value="C">
+                            <span>C. clear and interested</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q25" value="D">
+                            <span>D. clearly and interested</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q25"></div>
+                </div>
+
+                <p style="margin-top:10px;"><em>Conversation 5</em></p>
+                <p style="margin-left:8px; font-size:0.95rem;">
+                    Programme Director: Thanks for meeting me, Pim. I read your reflection on the “-ed vs -ing” lesson. You seemed quite critical.<br>
+                    Pim: I hope it didn’t sound too rude. I wrote that some of the examples were “a bit boring,” but I meant the slides, not you.<br>
+                    Programme Director: Don’t worry. Your comment was actually very <strong>___ (26)</strong>. You distinguished your personal feeling from your judgement of the material.<br>
+                    Pim: The lesson made me realise how often I say “I’m boring” when I mean “I’m bored.” It’s slightly <strong>___ (27)</strong> when I think about past emails.<br>
+                    Programme Director: That’s normal. Many B2 learners are <strong>___ (28)</strong> how adjectives change the level of politeness.<br>
+                    Pim: I’m now more <strong>___ (29)</strong> checking whether I’m describing the source of the feeling or the receiver.<br>
+                    Programme Director: That’s a good habit. I’m very <strong>___ (30)</strong> the progress you’ve made this semester.
+                </p>
+
+                <div class="question" data-q="q26" data-section="S3">
+                    <div class="question-number">Q26.</div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q26" value="A">
+                            <span>A. annoying</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q26" value="B">
+                            <span>B. annoyed</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q26" value="C">
+                            <span>C. useful</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q26" value="D">
+                            <span>D. confusing</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q26"></div>
+                </div>
+
+                <div class="question" data-q="q27" data-section="S3">
+                    <div class="question-number">Q27.</div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q27" value="A">
+                            <span>A. embarrassing</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q27" value="B">
+                            <span>B. embarrassed</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q27" value="C">
+                            <span>C. annoyed</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q27" value="D">
+                            <span>D. worrying</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q27"></div>
+                </div>
+
+                <div class="question" data-q="q28" data-section="S3">
+                    <div class="question-number">Q28.</div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q28" value="A">
+                            <span>A. surprising how</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q28" value="B">
+                            <span>B. surprised by</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q28" value="C">
+                            <span>C. surprised at</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q28" value="D">
+                            <span>D. surprising in</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q28"></div>
+                </div>
+
+                <div class="question" data-q="q29" data-section="S3">
+                    <div class="question-number">Q29.</div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q29" value="A">
+                            <span>A. conscious of</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q29" value="B">
+                            <span>B. conscious about of</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q29" value="C">
+                            <span>C. interested of</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q29" value="D">
+                            <span>D. interest in</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q29"></div>
+                </div>
+
+                <div class="question" data-q="q30" data-section="S3">
+                    <div class="question-number">Q30.</div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q30" value="A">
+                            <span>A. proud for</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q30" value="B">
+                            <span>B. proud about</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q30" value="C">
+                            <span>C. proud of</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q30" value="D">
+                            <span>D. proud at</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q30"></div>
+                </div>
+            </div>
+            <div class="section-footer">
+                <div class="score-display" id="score-S1">Q1–10: <strong>0 / 10</strong></div>
+                <div class="score-display" id="score-S2">Q11–20: <strong>0 / 10</strong></div>
+                <div class="score-display" id="score-S3">Q21–30: <strong>0 / 10</strong></div>
+            </div>
+        </section>
+
+        <!-- PART 2 – READING SKILL -->
+        <section class="section-card" id="part2">
+            <div class="section-header">
+                <div>
+                    <h2 class="section-title">Part 2 – Reading Skill (Questions 31–60)</h2>
+                    <p class="section-subtitle">Text Completion and Reading Comprehension</p>
+                </div>
+                <div>
+                    <button onclick="gradeSection('S4')">Grade Q31–42</button>
+                    <button onclick="gradeSection('S5')">Grade Q43–60</button>
+                </div>
+            </div>
+            <div class="section-body">
+                <p class="instructions"><strong>Section 4 (Q31–42):</strong> Text completion. Choose the best word or phrase to complete each gap.</p>
+
+                <p><strong>Passage 1</strong> – Email Language in International Teams</p>
+                <p style="margin-left:8px; font-size:0.95rem;">
+                    In many multinational companies, English is used as a common language. However, the success of communication does not depend only on grammar; it also depends on how politely emotions are expressed. For example, an employee who writes “This policy is ridiculous and annoying” may be technically correct, but the tone is very direct. A softer option would be “I’m a little <strong>___ (31)</strong> about how this policy will affect our workload.”
+                    <br><br>
+                    Training departments now encourage staff to separate their personal feelings from their judgement of the situation. Saying “I am <strong>___ (32)</strong> the last-minute changes” focuses on your reaction, while “These changes are <strong>___ (33)</strong> for the team” criticises the decision itself. Both may be true, but they have different effects on the reader.
+                    <br><br>
+                    Another challenge for B2 users is choosing the right preposition. We say “worried <strong>___ (34)</strong> deadlines,” “interested <strong>___ (35)</strong> professional development,” and “responsible <strong>___ (36)</strong> customer safety.” Small mistakes with prepositions rarely block understanding, but they can make messages sound less professional.
+                </p>
+
+                <!-- Q31–36 -->
+                <div class="question" data-q="q31" data-section="S4">
+                    <div class="question-number">Q31.</div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q31" value="A">
+                            <span>A. worried</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q31" value="B">
+                            <span>B. worrying</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q31" value="C">
+                            <span>C. confused</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q31" value="D">
+                            <span>D. confusing</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q31"></div>
+                </div>
+
+                <div class="question" data-q="q32" data-section="S4">
+                    <div class="question-number">Q32.</div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q32" value="A">
+                            <span>A. annoy</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q32" value="B">
+                            <span>B. annoyed about</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q32" value="C">
+                            <span>C. annoying about</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q32" value="D">
+                            <span>D. annoyed at of</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q32"></div>
+                </div>
+
+                <div class="question" data-q="q33" data-section="S4">
+                    <div class="question-number">Q33.</div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q33" value="A">
+                            <span>A. annoyed</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q33" value="B">
+                            <span>B. annoying</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q33" value="C">
+                            <span>C. worried</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q33" value="D">
+                            <span>D. worrying</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q33"></div>
+                </div>
+
+                <div class="question" data-q="q34" data-section="S4">
+                    <div class="question-number">Q34.</div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q34" value="A">
+                            <span>A. about</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q34" value="B">
+                            <span>B. of</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q34" value="C">
+                            <span>C. at</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q34" value="D">
+                            <span>D. in</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q34"></div>
+                </div>
+
+                <div class="question" data-q="q35" data-section="S4">
+                    <div class="question-number">Q35.</div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q35" value="A">
+                            <span>A. about</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q35" value="B">
+                            <span>B. in</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q35" value="C">
+                            <span>C. of</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q35" value="D">
+                            <span>D. at</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q35"></div>
+                </div>
+
+                <div class="question" data-q="q36" data-section="S4">
+                    <div class="question-number">Q36.</div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q36" value="A">
+                            <span>A. about</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q36" value="B">
+                            <span>B. for</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q36" value="C">
+                            <span>C. of</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q36" value="D">
+                            <span>D. to</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q36"></div>
+                </div>
+
+                <p style="margin-top:14px;"><strong>Passage 2</strong> – From “Good in English” to “Good at Emailing”</p>
+                <p style="margin-left:8px; font-size:0.95rem;">
+                    Many university students describe themselves as “good in English,” but still feel insecure when writing to lecturers, supervisors, or potential employers. One reason is that traditional grammar courses do not always focus on the specific adjective–preposition “chunks” that appear in real emails. Learners may know the word “responsible,” for example, but be unsure whether to write “responsible <strong>___ (37)</strong> organising the event” or “responsible <strong>___ (38)</strong> the event.”
+                    <br><br>
+                    Corpus research on student emails shows that certain combinations are extremely frequent: “good <strong>___ (39)</strong> presentations,” “proud <strong>___ (40)</strong> my team,” “nervous <strong>___ (41)</strong> the interview,” and “excited <strong>___ (42)</strong> joining the project.” Once these patterns are stored as ready-made units, B2 learners can spend less time worrying about form and more time thinking about content and tone.
+                </p>
+
+                <!-- Q37–42 -->
+                <div class="question" data-q="q37" data-section="S4">
+                    <div class="question-number">Q37.</div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q37" value="A">
+                            <span>A. in</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q37" value="B">
+                            <span>B. for</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q37" value="C">
+                            <span>C. at</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q37" value="D">
+                            <span>D. of</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q37"></div>
+                </div>
+
+                <div class="question" data-q="q38" data-section="S4">
+                    <div class="question-number">Q38.</div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q38" value="A">
+                            <span>A. of</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q38" value="B">
+                            <span>B. for</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q38" value="C">
+                            <span>C. in</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q38" value="D">
+                            <span>D. to</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q38"></div>
+                </div>
+
+                <div class="question" data-q="q39" data-section="S4">
+                    <div class="question-number">Q39.</div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q39" value="A">
+                            <span>A. in</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q39" value="B">
+                            <span>B. for</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q39" value="C">
+                            <span>C. of</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q39" value="D">
+                            <span>D. at</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q39"></div>
+                </div>
+
+                <div class="question" data-q="q40" data-section="S4">
+                    <div class="question-number">Q40.</div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q40" value="A">
+                            <span>A. at</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q40" value="B">
+                            <span>B. for</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q40" value="C">
+                            <span>C. of</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q40" value="D">
+                            <span>D. about</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q40"></div>
+                </div>
+
+                <div class="question" data-q="q41" data-section="S4">
+                    <div class="question-number">Q41.</div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q41" value="A">
+                            <span>A. at</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q41" value="B">
+                            <span>B. about</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q41" value="C">
+                            <span>C. for</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q41" value="D">
+                            <span>D. in</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q41"></div>
+                </div>
+
+                <div class="question" data-q="q42" data-section="S4">
+                    <div class="question-number">Q42.</div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q42" value="A">
+                            <span>A. about</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q42" value="B">
+                            <span>B. of</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q42" value="C">
+                            <span>C. for</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q42" value="D">
+                            <span>D. at</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q42"></div>
+                </div>
+
+                <hr style="margin:18px 0; border:none; border-top:1px solid var(--border);">
+
+                <p class="instructions"><strong>Section 5 (Q43–60):</strong> Reading comprehension. Choose the best answer for each question.</p>
+
+                <!-- Passage 3 -->
+                <p><strong>Passage 3</strong> – A Small Change in Adjectives, a Big Change in Leadership</p>
+                <p style="margin-left:8px; font-size:0.95rem;">
+                    When Anong became head of a research unit at an international university, she decided not to change any major policies during her first semester. Instead, she focused on the language of everyday communication. She noticed that team members often described projects as “boring,” “confusing,” or “annoying” in meetings. What worried her more was that they sometimes used the same adjectives for their colleagues.
+                    <br><br>
+                    Anong introduced a simple rule at the next team meeting: describe your own feeling with an “-ed” adjective and use an “-ing” adjective only for processes or tasks. At first, some colleagues found this distinction artificial. However, when they compared two sentences – “I am frustrated by the schedule” and “You are frustrating” – they quickly understood how the second could damage relationships.
+                    <br><br>
+                    Three months later, the atmosphere in the unit had changed noticeably. Staff still expressed negative emotions, but they did so more carefully: “I’m a bit disappointed by the delay,” or “The approval process is quite tiring.” Interestingly, survey data showed a small but real increase in job satisfaction. Anong believes this is because people now criticise systems instead of attacking each other personally.
+                </p>
+
+                <!-- Q43–48 -->
+                <div class="question" data-q="q43" data-section="S5">
+                    <div class="question-number">Q43.</div>
+                    <div class="question-text">
+                        What was Anong’s main strategy in her first semester as head of the unit?
+                    </div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q43" value="A">
+                            <span>A. To rewrite all research policies immediately</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q43" value="B">
+                            <span>B. To focus on the language used in everyday communication</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q43" value="C">
+                            <span>C. To reduce the number of meetings by half</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q43" value="D">
+                            <span>D. To ban negative adjectives from meetings</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q43"></div>
+                </div>
+
+                <div class="question" data-q="q44" data-section="S5">
+                    <div class="question-number">Q44.</div>
+                    <div class="question-text">
+                        Why was Anong worried by the way staff used adjectives?
+                    </div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q44" value="A">
+                            <span>A. They never used any emotional adjectives at all.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q44" value="B">
+                            <span>B. They used adjectives only for tasks, not for colleagues.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q44" value="C">
+                            <span>C. They sometimes used negative adjectives to describe colleagues themselves.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q44" value="D">
+                            <span>D. They only used positive adjectives and hid their real feelings.</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q44"></div>
+                </div>
+
+                <div class="question" data-q="q45" data-section="S5">
+                    <div class="question-number">Q45.</div>
+                    <div class="question-text">
+                        According to the passage, what is the main risk of saying “You are frustrating” to a colleague?
+                    </div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q45" value="A">
+                            <span>A. It sounds too academic.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q45" value="B">
+                            <span>B. It focuses on the person rather than the situation.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q45" value="C">
+                            <span>C. It is grammatically incorrect at B2 level.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q45" value="D">
+                            <span>D. It does not clearly express any emotion.</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q45"></div>
+                </div>
+
+                <div class="question" data-q="q46" data-section="S5">
+                    <div class="question-number">Q46.</div>
+                    <div class="question-text">
+                        What change was observed three months after the new rule?
+                    </div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q46" value="A">
+                            <span>A. Staff stopped expressing negative emotions.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q46" value="B">
+                            <span>B. Staff used only written surveys to complain.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q46" value="C">
+                            <span>C. Staff expressed negative emotions more carefully.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q46" value="D">
+                            <span>D. Staff refused to mention emotions in meetings.</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q46"></div>
+                </div>
+
+                <div class="question" data-q="q47" data-section="S5">
+                    <div class="question-number">Q47.</div>
+                    <div class="question-text">
+                        Which sentence best summarises Anong’s conclusion?
+                    </div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q47" value="A">
+                            <span>A. Clear policies are more important than polite language.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q47" value="B">
+                            <span>B. Criticising systems instead of people can improve job satisfaction.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q47" value="C">
+                            <span>C. Emotional adjectives should be avoided in professional settings.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q47" value="D">
+                            <span>D. English is not suitable for sensitive workplace discussions.</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q47"></div>
+                </div>
+
+                <div class="question" data-q="q48" data-section="S5">
+                    <div class="question-number">Q48.</div>
+                    <div class="question-text">
+                        In the passage, the word “artificial” is closest in meaning to:
+                    </div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q48" value="A">
+                            <span>A. unnecessary</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q48" value="B">
+                            <span>B. not real or natural</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q48" value="C">
+                            <span>C. very scientific</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q48" value="D">
+                            <span>D. extremely simple</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q48"></div>
+                </div>
+
+                <!-- Passage 4 -->
+                <p style="margin-top:18px;"><strong>Passage 4</strong> – Listening Between the Lines: Adjectives in Student Presentations</p>
+                <p style="margin-left:8px; font-size:0.95rem;">
+                    At a Thai university’s bilingual programme, lecturers noticed that many fourth-year students were confident when presenting research results but less effective during Q&amp;A sessions. Recordings revealed an interesting pattern: students frequently used “-ed” and “-ing” adjectives, but not always in ways that matched their intended message.
+                    <br><br>
+                    In one presentation, a student described her survey on online learning platforms. She said, “The results are very disappointed because students are not satisfied with feedback.” The lecturer later explained that “disappointing” would have been a better choice, because the results were the source of the negative feeling. In another case, a student told the audience, “Our participants were very worrying about privacy,” when he meant that they felt worried.
+                    <br><br>
+                    To address this, the programme introduced a short workshop on “reading between the lines” in English. Students analysed real excerpts from presentations and emails, and discussed how different adjective choices changed the implied attitude. They also practised using adjective–preposition combinations such as “concerned about,” “confident in,” and “impressed by.” After the workshop, lecturers reported that students sounded more precise and more professional in final-year conferences.
+                </p>
+
+                <!-- Q49–54 -->
+                <div class="question" data-q="q49" data-section="S5">
+                    <div class="question-number">Q49.</div>
+                    <div class="question-text">
+                        What was the main problem lecturers identified in Q&amp;A sessions?
+                    </div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q49" value="A">
+                            <span>A. Students did not understand the questions.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q49" value="B">
+                            <span>B. Students avoided using emotional language.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q49" value="C">
+                            <span>C. Students misused “-ed” and “-ing” adjectives.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q49" value="D">
+                            <span>D. Students refused to answer difficult questions.</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q49"></div>
+                </div>
+
+                <div class="question" data-q="q50" data-section="S5">
+                    <div class="question-number">Q50.</div>
+                    <div class="question-text">
+                        Why is “disappointing” better than “disappointed” in the sentence about survey results?
+                    </div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q50" value="A">
+                            <span>A. Because “results” are the source of the feeling.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q50" value="B">
+                            <span>B. Because “disappointed” is not used in academic English.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q50" value="C">
+                            <span>C. Because “disappointed” is always too informal.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q50" value="D">
+                            <span>D. Because “disappointing” is the only adjective accepted in CEFR B2.</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q50"></div>
+                </div>
+
+                <div class="question" data-q="q51" data-section="S5">
+                    <div class="question-number">Q51.</div>
+                    <div class="question-text">
+                        What does the phrase “reading between the lines” suggest about the workshop?
+                    </div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q51" value="A">
+                            <span>A. It focused only on pronunciation.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q51" value="B">
+                            <span>B. It focused on hidden meanings and attitudes in language.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q51" value="C">
+                            <span>C. It was mainly about reading speed.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q51" value="D">
+                            <span>D. It trained students to memorise long word lists.</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q51"></div>
+                </div>
+
+                <div class="question" data-q="q52" data-section="S5">
+                    <div class="question-number">Q52.</div>
+                    <div class="question-text">
+                        Which of the following adjective–preposition pairs was practised in the workshop?
+                    </div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q52" value="A">
+                            <span>A. excited of</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q52" value="B">
+                            <span>B. proud for</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q52" value="C">
+                            <span>C. impressed by</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q52" value="D">
+                            <span>D. bored from</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q52"></div>
+                </div>
+
+                <div class="question" data-q="q53" data-section="S5">
+                    <div class="question-number">Q53.</div>
+                    <div class="question-text">
+                        What was one reported result of the workshop?
+                    </div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q53" value="A">
+                            <span>A. Students used more jokes in their presentations.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q53" value="B">
+                            <span>B. Students spoke less during conferences.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q53" value="C">
+                            <span>C. Students sounded more precise and professional.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q53" value="D">
+                            <span>D. Students stopped using adjectives completely.</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q53"></div>
+                </div>
+
+                <div class="question" data-q="q54" data-section="S5">
+                    <div class="question-number">Q54.</div>
+                    <div class="question-text">
+                        In the second paragraph, the student who said “participants were very worrying about privacy” probably wanted to say that the participants:
+                    </div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q54" value="A">
+                            <span>A. felt worried about privacy</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q54" value="B">
+                            <span>B. caused worry for the researcher</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q54" value="C">
+                            <span>C. were worried by the lecturer</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q54" value="D">
+                            <span>D. made the survey results disappointing</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q54"></div>
+                </div>
+
+                <!-- Passage 5 -->
+                <p style="margin-top:18px;"><strong>Passage 5</strong> – An App That Tracks Your Tone</p>
+                <p style="margin-left:8px; font-size:0.95rem;">
+                    A start-up in Bangkok has created an email plug-in designed specifically for B1–B2 university students. Once installed, the plug-in scans outgoing messages for common problems with emotional adjectives and prepositions. If a student writes “I am interesting in your course” or “I feel very annoyed for your decision,” the plug-in highlights the phrase and offers two or three alternatives with different levels of politeness.
+                    <br><br>
+                    What makes the tool innovative is not just the grammar suggestions, but the way it visualises “tone.” Next to each alternative sentence, a small bar shows how strong or soft the wording sounds in a typical academic context. For example, “I am extremely disappointed by the delay” appears on the “strong” end of the scale, while “I’m a bit worried about the delay” is positioned closer to the “soft” end. The developers argue that this helps students move beyond a simple choice between “correct” and “incorrect” English.
+                    <br><br>
+                    Early testing at three universities suggests that the plug-in can change students’ behaviour. Users report that they now think more carefully about whether they are criticising a person or a process. Interestingly, some teachers say they feel more “impressed by” the quality of student emails, while also being “concerned about” over-reliance on technology. They worry that, without the plug-in, students might struggle to apply the same principles in handwritten exams.
+                </p>
+
+                <!-- Q55–60 -->
+                <div class="question" data-q="q55" data-section="S5">
+                    <div class="question-number">Q55.</div>
+                    <div class="question-text">
+                        According to the passage, what is the main function of the plug-in?
+                    </div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q55" value="A">
+                            <span>A. To translate emails into Thai.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q55" value="B">
+                            <span>B. To correct spelling errors only.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q55" value="C">
+                            <span>C. To highlight problems with emotional adjectives and prepositions.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q55" value="D">
+                            <span>D. To rewrite student essays automatically.</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q55"></div>
+                </div>
+
+                <div class="question" data-q="q56" data-section="S5">
+                    <div class="question-number">Q56.</div>
+                    <div class="question-text">
+                        How does the plug-in show differences in tone?
+                    </div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q56" value="A">
+                            <span>A. By changing the colour of the whole email.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q56" value="B">
+                            <span>B. By giving a numerical score from 0 to 100.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q56" value="C">
+                            <span>C. By deleting sentences that sound too strong.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q56" value="D">
+                            <span>D. By displaying a bar from “soft” to “strong” for each option.</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q56"></div>
+                </div>
+
+                <div class="question" data-q="q57" data-section="S5">
+                    <div class="question-number">Q57.</div>
+                    <div class="question-text">
+                        What is one benefit reported by users?
+                    </div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q57" value="A">
+                            <span>A. They write fewer emails.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q57" value="B">
+                            <span>B. They think more carefully about what and whom they are criticising.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q57" value="C">
+                            <span>C. They no longer need to plan their ideas.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q57" value="D">
+                            <span>D. They can avoid all emotional adjectives.</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q57"></div>
+                </div>
+
+                <div class="question" data-q="q58" data-section="S5">
+                    <div class="question-number">Q58.</div>
+                    <div class="question-text">
+                        Why are some teachers “concerned about” the plug-in?
+                    </div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q58" value="A">
+                            <span>A. They believe it makes emails too emotional.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q58" value="B">
+                            <span>B. They fear students may become dependent on the technology.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q58" value="C">
+                            <span>C. They think it is not accurate enough at B2 level.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q58" value="D">
+                            <span>D. They worry it will replace final exams.</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q58"></div>
+                </div>
+
+                <div class="question" data-q="q59" data-section="S5">
+                    <div class="question-number">Q59.</div>
+                    <div class="question-text">
+                        Which adjective–preposition pair from the passage best describes the teachers’ mixed reaction?
+                    </div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q59" value="A">
+                            <span>A. bored of / bored with</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q59" value="B">
+                            <span>B. proud at / proud for</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q59" value="C">
+                            <span>C. impressed by / concerned about</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q59" value="D">
+                            <span>D. nervous in / nervous for</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q59"></div>
+                </div>
+
+                <div class="question" data-q="q60" data-section="S5">
+                    <div class="question-number">Q60.</div>
+                    <div class="question-text">
+                        Overall, what is the writer’s attitude towards the plug-in?
+                    </div>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q60" value="A">
+                            <span>A. Completely negative – it creates more problems than it solves.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q60" value="B">
+                            <span>B. Mainly positive, but aware of potential risks.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q60" value="C">
+                            <span>C. Neutral and uninterested in the topic.</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q60" value="D">
+                            <span>D. Strongly critical of using any technology in education.</span>
+                        </label>
+                    </div>
+                    <div class="feedback" id="fb-q60"></div>
+                </div>
+            </div>
+            <div class="section-footer">
+                <div class="score-display" id="score-S4">Q31–42: <strong>0 / 12</strong></div>
+                <div class="score-display" id="score-S5">Q43–60: <strong>0 / 18</strong></div>
+            </div>
+        </section>
+    </main>
+</div>
+
+<script>
+    // Answer key from the B2 exam paper
+    const answerKey = {
+        q1: "B", q2: "C", q3: "C", q4: "B", q5: "B",
+        q6: "C", q7: "C", q8: "B", q9: "A", q10: "B",
+
+        q11: "A", q12: "A", q13: "C", q14: "C",
+        q15: "A", q16: "B", q17: "C", q18: "A",
+        q19: "B", q20: "B",
+
+        q21: "A", q22: "B", q23: "A", q24: "B", q25: "A",
+        q26: "C", q27: "A", q28: "B", q29: "A", q30: "C",
+
+        q31: "A", q32: "B", q33: "B", q34: "A", q35: "B", q36: "B",
+
+        q37: "B", q38: "B", q39: "D", q40: "C", q41: "B", q42: "A",
+
+        q43: "B", q44: "C", q45: "B", q46: "C", q47: "B", q48: "B",
+        q49: "C", q50: "A", q51: "B", q52: "C", q53: "C", q54: "A",
+        q55: "C", q56: "D", q57: "B", q58: "B", q59: "C", q60: "B"
+    };
+
+    // Mapping section codes to question IDs
+    const sections = {
+        S1: ["q1","q2","q3","q4","q5","q6","q7","q8","q9","q10"],
+        S2: ["q11","q12","q13","q14","q15","q16","q17","q18","q19","q20"],
+        S3: ["q21","q22","q23","q24","q25","q26","q27","q28","q29","q30"],
+        S4: ["q31","q32","q33","q34","q35","q36","q37","q38","q39","q40","q41","q42"],
+        S5: ["q43","q44","q45","q46","q47","q48","q49","q50","q51","q52","q53","q54","q55","q56","q57","q58","q59","q60"]
+    };
+
+    function gradeSection(sectionCode) {
+        const qIds = sections[sectionCode];
+        if (!qIds) return;
+
+        let correctCount = 0;
+        qIds.forEach(qId => {
+            const questionDiv = document.querySelector(`.question[data-q="${qId}"]`);
+            if (!questionDiv) return;
+
+            // Clear previous state
+            questionDiv.classList.remove("correct", "incorrect");
+            const fb = document.getElementById(`fb-${qId}`);
+            if (fb) {
+                fb.textContent = "";
+                fb.classList.remove("correct", "incorrect");
+            }
+
+            const chosen = document.querySelector(`input[name="${qId}"]:checked`);
+            const correct = answerKey[qId];
+
+            if (!correct) return;
+
+            if (!chosen) {
+                // no answer
+                if (fb) {
+                    fb.textContent = "No answer selected.";
+                    fb.classList.add("incorrect");
+                }
+                questionDiv.classList.add("incorrect");
+            } else if (chosen.value === correct) {
+                correctCount++;
+                questionDiv.classList.add("correct");
+                if (fb) {
+                    fb.textContent = "Correct.";
+                    fb.classList.add("correct");
+                }
+            } else {
+                questionDiv.classList.add("incorrect");
+                if (fb) {
+                    fb.textContent = "Incorrect.";
+                    fb.classList.add("incorrect");
+                }
+            }
+        });
+
+        const total = qIds.length;
+        const scoreEl = document.getElementById(`score-${sectionCode}`);
+        if (scoreEl) {
+            scoreEl.innerHTML = `${prettySectionLabel(sectionCode)}: <strong>${correctCount} / ${total}</strong>`;
+        }
+        updateGlobalSummary();
+    }
+
+    function gradeAll() {
+        Object.keys(sections).forEach(code => gradeSection(code));
+    }
+
+    function resetExam() {
+        // Clear radios
+        const radios = document.querySelectorAll('input[type="radio"]');
+        radios.forEach(r => r.checked = false);
+
+        // Clear visual state
+        const questions = document.querySelectorAll('.question');
+        questions.forEach(q => {
+            q.classList.remove("correct","incorrect");
+        });
+
+        const feedbacks = document.querySelectorAll('.feedback');
+        feedbacks.forEach(fb => {
+            fb.textContent = "";
+            fb.classList.remove("correct","incorrect");
+        });
+
+        // Reset section scores
+        document.getElementById("score-S1").innerHTML = "Q1–10: <strong>0 / 10</strong>";
+        document.getElementById("score-S2").innerHTML = "Q11–20: <strong>0 / 10</strong>";
+        document.getElementById("score-S3").innerHTML = "Q21–30: <strong>0 / 10</strong>";
+        document.getElementById("score-S4").innerHTML = "Q31–42: <strong>0 / 12</strong>";
+        document.getElementById("score-S5").innerHTML = "Q43–60: <strong>0 / 18</strong>";
+
+        document.getElementById("globalSummary").textContent = "";
+    }
+
+    function prettySectionLabel(code) {
+        switch(code) {
+            case "S1": return "Q1–10";
+            case "S2": return "Q11–20";
+            case "S3": return "Q21–30";
+            case "S4": return "Q31–42";
+            case "S5": return "Q43–60";
+            default: return code;
+        }
+    }
+
+    function updateGlobalSummary() {
+        let totalCorrect = 0;
+        let totalQuestions = 0;
+
+        Object.keys(sections).forEach(code => {
+            const qIds = sections[code];
+            qIds.forEach(qId => {
+                totalQuestions++;
+                const chosen = document.querySelector(`input[name="${qId}"]:checked`);
+                const correct = answerKey[qId];
+                if (chosen && correct && chosen.value === correct) {
+                    totalCorrect++;
+                }
+            });
+        });
+
+        const summaryEl = document.getElementById("globalSummary");
+        if (totalQuestions === 0) {
+            summaryEl.textContent = "";
+            return;
+        }
+        const percent = (totalCorrect / totalQuestions * 100).toFixed(1);
+        summaryEl.innerHTML = `<span><strong>Total score:</strong> ${totalCorrect} / ${totalQuestions}</span><span>(${percent}%)</span>`;
+    }
+</script>
+</body>
+</html>
